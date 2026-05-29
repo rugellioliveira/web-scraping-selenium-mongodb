@@ -60,9 +60,14 @@ web-scraping-selenium-mongodb/
 │   └── produtos_amazon.csv
 │
 ├── images/
+│   ├── mongodb.png
+│   ├── navegador_chrome.png
+│   ├── terminal.png
+│   └── web scraping.png
 │
 ├── notebooks/
-│   └── exploracao.ipynb
+│   ├── exploracao_mongodb.ipynb
+│   └── exploracao_scraper.ipynb
 │
 ├── src/
 │   ├── scraper.py
